@@ -187,12 +187,12 @@
     "url": "mail.latfa.net",
     "icon": "https://raw.githubusercontent.com/LeastAuthority/infrastructure-upptime/master/assets/postfix.png",
     "slug": "smtp-la",
-    "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "74.92%",
-    "uptimeWeek": "94.92%",
-    "uptimeMonth": "98.72%",
-    "uptimeYear": "99.60%",
+    "status": "up",
+    "uptime": "99.59%",
+    "uptimeDay": "72.83%",
+    "uptimeWeek": "94.62%",
+    "uptimeMonth": "98.65%",
+    "uptimeYear": "99.59%",
     "time": 143,
     "timeDay": 142,
     "timeWeek": 142,
@@ -211,7 +211,7 @@
       "2026-11-05": 14,
       "2026-11-30": 27,
       "2026-12-01": 124,
-      "2026-12-02": 363
+      "2026-12-02": 393
     }
   },
   {
