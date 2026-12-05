@@ -187,7 +187,7 @@
     "url": "mail.latfa.net",
     "icon": "https://raw.githubusercontent.com/LeastAuthority/infrastructure-upptime/master/assets/postfix.png",
     "slug": "smtp-la",
-    "status": "down",
+    "status": "up",
     "uptime": "99.54%",
     "uptimeDay": "97.69%",
     "uptimeWeek": "92.99%",
