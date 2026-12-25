@@ -1,7 +1,7 @@
 url: $URL_ZULIP_EVAL
-status: up
-code: 200
-responseTime: 787
-lastUpdated: 2026-12-24T23:00:35.492Z
+status: down
+code: 404
+responseTime: 477
+lastUpdated: 2026-12-25T02:35:55.142Z
 startTime: 2025-09-08T17:56:43.896Z
 generator: Upptime <https://github.com/upptime/upptime>
