@@ -88,7 +88,7 @@
     "time": 715,
     "timeDay": 769,
     "timeWeek": 792,
-    "timeMonth": 761,
+    "timeMonth": 759,
     "timeYear": 709,
     "dailyMinutesDown": {}
   },
@@ -187,7 +187,7 @@
     "url": "mail.latfa.net",
     "icon": "https://raw.githubusercontent.com/LeastAuthority/infrastructure-upptime/master/assets/postfix.png",
     "slug": "smtp-la",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
